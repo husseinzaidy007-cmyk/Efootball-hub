@@ -1,0 +1,6 @@
+{
+  "name": "eFootball Market",
+  "description": "Secure, verified marketplace for buying and selling eFootball game accounts in Tanzania, featuring dynamic TSh pricing review, community chat posts, and Admin secure WhatsApp fulfillment routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
